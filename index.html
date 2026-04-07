@@ -1,0 +1,2717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>KS Tex | Premium Clothing Wholesaler in Salem</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%%22 y1=%220%%22 x2=%22100%%22 y2=%22100%%22><stop offset=%220%%22 style=%22stop-color:%23e4fc13%22/><stop offset=%22100%%22 style=%22stop-color:%236A01B5%22/></linearGradient></defs><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%231a1a1a%22/><text x=%2250%%22 y=%2255%%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Outfit, sans-serif%22 font-weight=%22900%22 font-size=%2250%22 fill=%22url(%23g)%22>KS</text></svg>">
+    <meta name="description"
+        content="Salem's premium women-owned clothing wholesaler. High-quality fabrics and bulk clothing with the best wholesale rates in Tamil Nadu.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #6A01B5;
+            --primary-dark: #3d006b;
+            --secondary: #e4fc13;
+            --secondary-light: #eff7a9;
+            --bg-color: #fdfbf7;
+            --text-dark: #1a1a1a;
+            --text-light: #4a4a4a;
+            --white: #ffffff;
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        /* Master Typography & Resets */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+            max-width: 100vw;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.7;
+            font-size: 16px;
+            font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            /* Fixes rogue blinking text cursors */
+            -webkit-user-select: none;
+            user-select: none;
+            cursor: default;
+        }
+
+        input,
+        textarea {
+            -webkit-user-select: text;
+            user-select: text;
+        }
+
+        a,
+        button,
+        .modal-close {
+            cursor: pointer;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .brand-font {
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw + 1rem, 3.2rem);
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: clamp(1.3rem, 2vw + 1rem, 1.6rem);
+            font-weight: 600;
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        p {
+            letter-spacing: 0.01em;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            font-weight: 500;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* Preloader Feature */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            background: var(--primary-dark);
+            display: flex;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+            overflow: hidden;
+        }
+
+        .preloader-split {
+            width: 100%;
+            display: flex;
+            height: 100vh;
+        }
+
+        .preloader-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: var(--bg-color);
+            position: relative;
+            z-index: 2;
+            box-shadow: 10px 0 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .preloader-right {
+            flex: 1;
+            position: relative;
+            background: url('assets/readymade_kurtis_1775544044784.png') center/cover;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .preloader-right::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 26, 26, 0.7);
+            z-index: 1;
+        }
+
+        .preloader-right>* {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+
+        .pulse-logo {
+            text-align: center;
+            color: var(--primary);
+            font-size: clamp(3rem, 6vw, 4.5rem);
+            font-weight: 700;
+            opacity: 0;
+            animation: fadeSlideRight 1s forwards 0.2s;
+        }
+
+        .pulse-logo span {
+            display: block;
+            font-family: 'Inter';
+            font-size: 1.1rem;
+            font-weight: 500;
+            font-variant: small-caps;
+            letter-spacing: 4px;
+            color: var(--secondary-dark, #a3872c);
+            margin-top: 5px;
+        }
+
+        @keyframes fadeSlideRight {
+            from {
+                transform: translateX(-40px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* 4 Image Circle Animation */
+        .circle-animation-wrapper {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            animation: spinZoomOut 3s cubic-bezier(0.8, 0, 0.2, 1) forwards;
+        }
+
+        .circle-img {
+            position: absolute;
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            border: 4px solid var(--secondary);
+            opacity: 1;
+        }
+
+        .img-a {
+            top: 0;
+            left: 115px;
+        }
+
+        .img-b {
+            bottom: 0;
+            left: 115px;
+        }
+
+        .img-c {
+            top: 115px;
+            left: 0;
+        }
+
+        .img-d {
+            top: 115px;
+            right: 0;
+        }
+
+        @keyframes spinZoomOut {
+            0% {
+                transform: scale(1.2) rotate(0deg);
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            70% {
+                transform: scale(1) rotate(360deg);
+                opacity: 1;
+            }
+
+            90% {
+                transform: scale(0.1) rotate(540deg);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(0) rotate(540deg);
+                opacity: 0;
+            }
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: var(--transition);
+            background: transparent;
+        }
+
+        nav.scrolled {
+            background: rgba(253, 251, 247, 0.85);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+            padding: 1rem 5%;
+        }
+
+        .nav-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        nav.scrolled .nav-logo {
+            color: var(--primary);
+        }
+
+        .nav-logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        nav.scrolled .nav-links a {
+            color: var(--text-dark);
+        }
+
+        nav.scrolled .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn-whatsapp-nav {
+            background: #25D366;
+            color: var(--white) !important;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: var(--transition);
+        }
+
+        .btn-whatsapp-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            color: var(--white) !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        nav.scrolled .menu-toggle {
+            color: var(--primary);
+        }
+
+        .mobile-only {
+            display: none;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 120px 5% 60px;
+            position: relative;
+            overflow: hidden;
+            background: url('assets/linen_rolls_1775544006232.png') center/cover;
+            gap: 2rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(-45deg, rgba(106, 1, 181, 0.85), rgba(61, 0, 107, 0.9));
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.4);
+            animation: float 10s linear infinite;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(0);
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-10vh) scale(1);
+                opacity: 0;
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            color: var(--white);
+        }
+
+        .hero-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            display: block;
+            opacity: 0;
+            animation: fadeUp 0.8s forwards 1.7s;
+        }
+
+        .hero h1 {
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 0.8s forwards 1.9s;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            opacity: 0;
+            animation: fadeUp 0.8s forwards 2.1s;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 0.8s forwards 2.3s;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Buttons with Ripple */
+        .btn {
+            padding: 0.8rem 2rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--primary-dark);
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary-light);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .ripple {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 50%;
+            transform: scale(0);
+            animation: ripple-anim 0.6s linear;
+            pointer-events: none;
+        }
+
+        @keyframes ripple-anim {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+
+        /* Trust Strip */
+        .trust-strip {
+            background: var(--white);
+            padding: 1.5rem 5%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            border-radius: 8px;
+            margin: -30px 5% 0;
+            position: relative;
+            z-index: 20;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .trust-icon {
+            font-size: 1.8rem;
+            color: var(--secondary);
+            background: rgba(212, 175, 55, 0.1);
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .trust-badge:hover .trust-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        .trust-text h4 {
+            color: var(--primary);
+            margin-bottom: 0.1rem;
+            font-size: 1.1rem;
+        }
+
+        .trust-text p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* Standard Sections */
+        .section {
+            padding: 4.5rem 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            max-width: 800px;
+            margin-inline: auto;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Products Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-image {
+            height: 320px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.3rem 0.8rem;
+            font-size: 0.8rem;
+            border-radius: 20px;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .btn-enquire {
+            width: 100%;
+            padding: 0.6rem;
+            font-size: 0.95rem;
+            border: 1px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: 1rem;
+        }
+
+        .product-card:hover .btn-enquire {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* About Section */
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            background: var(--white);
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-content h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-card {
+            flex: 1;
+            background: linear-gradient(135deg, #f7f3fa, #ffffff);
+            padding: 3rem 2.5rem;
+            border-radius: 12px;
+            color: var(--text-dark);
+            box-shadow: 0 20px 40px rgba(106, 1, 181, 0.08);
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: 1.2rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .contact-detail i {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-top: 0.2rem;
+        }
+
+        .contact-detail h4 {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        .contact-detail p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* Why Choose Us */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            border-bottom: 4px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 4px solid var(--secondary);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Retail Branding Section (Insta-Reel) */
+        .branding-section {
+            background: var(--bg-color);
+        }
+
+        .branding-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .branding-content {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: rgba(106, 1, 181, 0.1);
+            color: var(--primary);
+            padding: 0.4rem 1.2rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            width: fit-content;
+        }
+
+        .branding-slider {
+            position: relative;
+            min-height: 280px;
+            margin-top: 2rem;
+        }
+
+        .branding-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            pointer-events: none;
+        }
+
+        .branding-slide.active {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: all;
+        }
+
+        .branding-desc {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .branding-review {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid var(--secondary);
+        }
+
+        .review-stars {
+            color: var(--secondary);
+            margin-bottom: 0.8rem;
+        }
+
+        .branding-review p {
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .branding-review h4 {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .branding-controls {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            z-index: 10;
+            position: relative;
+        }
+
+        .brand-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: none;
+            background: var(--white);
+            color: var(--primary);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .brand-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .slide-dots {
+            display: flex;
+            gap: 0.5rem;
+            margin-left: 1rem;
+        }
+
+        .slide-dots .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .slide-dots .dot.active {
+            background: var(--primary);
+            width: 25px;
+            border-radius: 10px;
+        }
+
+        /* Insta-Reel Video Player */
+        .branding-video-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .reel-player {
+            position: relative;
+            width: 340px;
+            height: 600px;
+            background: #000;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            border: 8px solid var(--white);
+        }
+
+        #reel-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .reel-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0%, transparent 20%, transparent 60%, rgba(0, 0, 0, 0.9) 100%);
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 1.5rem 1rem;
+            color: var(--white);
+        }
+
+        .reel-header {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        .reel-actions {
+            position: absolute;
+            right: 1rem;
+            bottom: 8rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            align-items: center;
+            pointer-events: all;
+        }
+
+        .reel-icon {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.2rem;
+            font-size: 1.6rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .reel-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .reel-icon span {
+            font-size: 0.8rem;
+            font-weight: 500;
+            font-family: sans-serif;
+        }
+
+        .reel-footer {
+            position: relative;
+            z-index: 2;
+            pointer-events: all;
+        }
+
+        .reel-user {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .reel-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: var(--secondary);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .btn-follow {
+            background: transparent;
+            border: 1px solid var(--white);
+            color: var(--white);
+            padding: 0.3rem 1rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .reel-footer p {
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .reel-music {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            width: 200px;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        .reel-music i {
+            animation: spinMusic 3s linear infinite;
+        }
+
+        @keyframes spinMusic {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .testimonial-carousel {
+            display: flex;
+            gap: 2rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding-bottom: 2rem;
+            scrollbar-width: none;
+        }
+
+        .testimonial-carousel::-webkit-scrollbar {
+            display: none;
+        }
+
+        .testimonial-card {
+            min-width: calc(33.333% - 1.4rem);
+            background: #f4f4f4;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            scroll-snap-align: start;
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .testimonial-card:hover p,
+        .testimonial-card:hover h4 {
+            color: var(--white);
+        }
+
+        .stars {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info-wrap {
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-info-wrap h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-icon {
+            width: 45px;
+            height: 45px;
+            background: rgba(106, 1, 181, 0.1);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .info-item h4 {
+            font-size: 1.05rem;
+        }
+
+        .info-item p {
+            font-size: 0.95rem;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            border: 0;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            color: var(--white);
+            padding: 5rem 5% 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-column h3 {
+            color: var(--white);
+            margin-bottom: 1.8rem;
+            font-size: 1.2rem;
+            position: relative;
+            padding-bottom: 0.8rem;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--secondary);
+        }
+
+        .footer-column p {
+            color: #999;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column ul a {
+            color: #999;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-column ul a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-logo {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            display: inline-block;
+            margin-bottom: 1.2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .footer-divider {
+            width: 100%;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.05);
+            margin: 4rem 0 2rem;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        @media(max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 3rem;
+            }
+        }
+
+        @media(max-width: 576px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+        }
+
+        /* Floating WhatsApp */
+        .float-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            color: white;
+            border-radius: 50px;
+            font-size: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 2px 2px 15px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            animation: pulse-wa 2s infinite;
+        }
+
+        @keyframes pulse-wa {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Global Hero Element */
+        .hero-global {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 350px;
+            perspective: 1000px;
+            opacity: 0;
+            animation: fadeUp 0.8s forwards 2.5s;
+            cursor: pointer;
+        }
+
+        .globe-container {
+            position: relative;
+            width: 220px;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        .hero-global:hover .globe-container {
+            transform: rotateY(15deg) rotateX(-5deg) scale(1.05);
+        }
+
+        .globe-icon {
+            font-size: 9rem;
+            color: rgba(212, 175, 55, 0.7);
+            text-shadow: 0 0 40px rgba(212, 175, 55, 0.4);
+            animation: pulseGlobe 3s infinite alternate;
+            transition: all 0.4s ease;
+        }
+
+        .hero-global:hover .globe-icon {
+            color: var(--white);
+            text-shadow: 0 0 60px rgba(255, 255, 255, 0.8);
+        }
+
+        @keyframes pulseGlobe {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.05);
+            }
+        }
+
+        .orbit {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 1px dashed rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            transform: rotateX(70deg) rotateY(10deg);
+            animation: spinOrbit 12s linear infinite;
+        }
+
+        .orbit.reverse {
+            transform: rotateX(60deg) rotateY(-20deg);
+            border-color: rgba(212, 175, 55, 0.4);
+            animation: spinOrbitReverse 15s linear infinite;
+        }
+
+        .shipment-dot {
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            width: 10px;
+            height: 10px;
+            background: var(--white);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--white);
+        }
+
+        .orbit.reverse .shipment-dot {
+            background: var(--secondary);
+            box-shadow: 0 0 10px var(--secondary);
+        }
+
+        @keyframes spinOrbit {
+            100% {
+                transform: rotateX(70deg) rotateY(10deg) rotateZ(360deg);
+            }
+        }
+
+        @keyframes spinOrbitReverse {
+            100% {
+                transform: rotateX(60deg) rotateY(-20deg) rotateZ(-360deg);
+            }
+        }
+
+        .reach-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 2rem;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+
+        .hero-global:hover .reach-card {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-10px);
+            border-color: var(--secondary);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+
+        .reach-card h3 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .reach-card p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .reach-stats {
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transition: all 0.5s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .hero-global:hover .reach-stats {
+            max-height: 100px;
+            opacity: 1;
+            margin-top: 1rem;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .stat-item i {
+            color: var(--secondary);
+        }
+
+        /* Enquiry Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .modal-box {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 450px;
+            transform: scale(0.9);
+            opacity: 0;
+            transition: var(--transition);
+            position: relative;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-overlay.active .modal-box {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-light);
+            transition: var(--transition);
+        }
+
+        .modal-close:hover {
+            color: var(--primary);
+            transform: rotate(90deg);
+        }
+
+        .modal-header h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .modal-header p {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .form-group {
+            margin-bottom: 1.2rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--text-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(106, 1, 181, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .modal-footer {
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .btn-full {
+            width: 100%;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .processing-state {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(106, 1, 181, 0.1);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 1rem;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .success-state {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 1rem 0;
+        }
+
+        .success-icon {
+            font-size: 3rem;
+            color: #25D366;
+            margin-bottom: 1rem;
+            animation: fadeUp 0.5s ease forwards;
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media(max-width: 1024px) {
+            .trust-strip {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .about-section,
+            .contact-grid {
+                flex-direction: column;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-card {
+                min-width: calc(50% - 1rem);
+            }
+
+            .hero-global {
+                transform: scale(0.8);
+                right: -5%;
+            }
+
+            .preloader-split {
+                flex-direction: column;
+            }
+
+            .preloader-left,
+            .preloader-right {
+                height: 50vh;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .circle-animation-wrapper {
+                width: 220px;
+                height: 220px;
+                transform: scale(0.9);
+            }
+
+            .circle-img {
+                width: 90px;
+                height: 90px;
+                border-width: 2px;
+            }
+
+            .img-a {
+                top: 0;
+                left: 65px;
+            }
+
+            .img-b {
+                bottom: 0;
+                left: 65px;
+            }
+
+            .img-c {
+                top: 65px;
+                left: 0;
+            }
+
+            .img-d {
+                top: 65px;
+                right: 0;
+            }
+
+            .preloader-right h2 {
+                font-size: 1.8rem !important;
+            }
+
+            .preloader-right p {
+                font-size: 0.95rem !important;
+                margin-bottom: 2rem !important;
+            }
+
+            .branding-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .branding-video-container {
+                order: -1;
+            }
+
+            .reel-player {
+                width: 100%;
+                max-width: 360px;
+                height: 600px;
+                margin: 0 auto;
+            }
+
+            .branding-slider {
+                min-height: 300px;
+            }
+
+            .section {
+                padding: 3.5rem 5%;
+            }
+
+            .section-header {
+                margin-bottom: 2rem;
+            }
+
+            h1 {
+                font-size: clamp(2rem, 7vw, 2.5rem);
+            }
+
+            h2 {
+                font-size: clamp(1.8rem, 6vw, 2.2rem);
+            }
+
+            nav {
+                padding: 1rem 5%;
+            }
+
+            .mobile-only {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                left: auto;
+                right: -100%;
+                width: 80vw;
+                max-width: 320px;
+                height: 100svh;
+                background: var(--white);
+                flex-direction: column;
+                justify-content: flex-start;
+                padding: 3rem 2rem 2rem;
+                transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+                box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15);
+                gap: 0.8rem;
+                z-index: 1000;
+                border-top: none;
+                align-items: flex-start;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-links li {
+                width: 100%;
+                list-style: none;
+            }
+
+            .nav-links a {
+                color: var(--text-dark);
+                display: block;
+                width: 100%;
+                padding: 0.6rem 0;
+                font-size: 1.05rem;
+                font-weight: 600;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+            }
+
+            nav.scrolled .nav-links a {
+                color: var(--text-dark);
+            }
+
+            /* Keep hamburger above the drawer */
+            .menu-toggle {
+                display: block;
+                z-index: 1002;
+                position: relative;
+            }
+
+            .btn-whatsapp-nav {
+                text-align: center;
+                justify-content: center;
+                margin-top: 1rem;
+                border-radius: 8px;
+                width: 100%;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                justify-content: center;
+                padding-top: 100px;
+                padding-bottom: 40px;
+            }
+
+            .hero-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 1rem 0;
+                margin-top: -40px;
+            }
+
+            .hero-content p {
+                font-size: 1.05rem;
+                margin-bottom: 2rem;
+            }
+
+            .hero-cta {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                width: 100%;
+                gap: 1rem;
+            }
+
+            .hero-cta .btn {
+                width: auto;
+                justify-content: center;
+                padding: 0.7rem 1.4rem;
+                font-size: 0.9rem;
+            }
+
+            .hero-global {
+                display: none;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .trust-strip {
+                grid-template-columns: 1fr;
+                margin-top: -20px;
+                padding: 1.5rem;
+                gap: 1.2rem;
+            }
+
+            .testimonial-card {
+                min-width: 100%;
+                padding: 2rem 1.5rem;
+            }
+
+            .btn-enquire {
+                width: auto;
+                padding: 0.5rem 1.8rem;
+                font-size: 0.9rem;
+            }
+
+            .about-card {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .contact-info-wrap {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .modal-box {
+                padding: 1.5rem;
+                max-width: 95%;
+                margin: auto;
+            }
+
+            .map-container iframe {
+                min-height: 250px;
+            }
+
+            footer {
+                padding: 3rem 5% 2rem;
+            }
+        }
+
+        @media(max-width: 480px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero {
+                padding-top: 90px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .float-wa {
+                width: 55px;
+                height: 55px;
+                font-size: 28px;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .section {
+                padding: 3rem 5%;
+            }
+
+            .btn {
+                font-size: 0.85rem;
+                padding: 0.6rem 1.2rem;
+            }
+
+            .hero-cta .btn {
+                width: 100%;
+            }
+
+            .product-image {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-split">
+            <div class="preloader-left">
+                <div class="pulse-logo brand-font">KS Tex<span>Textiles & Garments</span></div>
+            </div>
+            <div class="preloader-right">
+                <div
+                    style="margin-bottom: 2.5rem; animation: fadeSlideRight 1s forwards 0.4s; opacity: 0; transform: translateX(-30px);">
+                    <h2 class="brand-font"
+                        style="color: var(--secondary); font-size: 2.5rem; margin-bottom: 0.5rem; letter-spacing: -1px;">
+                        Welcome to KS Tex</h2>
+                    <p style="color: var(--bg-color); font-size: 1.15rem; font-weight: 300;">Discover Salem's premium
+                        wholesale clothing and fabrics.</p>
+                </div>
+                <div class="circle-animation-wrapper">
+                    <div class="circle-img img-a"
+                        style="background-image: url('assets/silk_fabric_1775543939055.png');"></div>
+                    <div class="circle-img img-b" style="background-image: url('assets/saree_set_1775543987944.png');">
+                    </div>
+                    <div class="circle-img img-c"
+                        style="background-image: url('assets/embroidery_fabric_1775543970796.png');"></div>
+                    <div class="circle-img img-d"
+                        style="background-image: url('assets/cotton_print_1775543951934.png');"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo brand-font">KS <span>Tex</span></a>
+        <ul class="nav-links">
+            <li class="mobile-only" style="margin-bottom: 1rem;">
+                <h3 class="brand-font" style="color:var(--primary); font-size: 1.5rem; margin-bottom: 0.2rem;">KS <span
+                        style="color:var(--secondary-light);">Tex</span></h3>
+                <p style="font-size: 0.8rem; color:var(--text-light);">Premium Wholesale Fabric</p>
+            </li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="javascript:void(0)" onclick="openEnquiryModal('General Inquiry', '')" class="btn-whatsapp-nav"
+                    style="border:none;"><i class="fab fa-whatsapp"></i> Chat Now</a></li>
+            <li class="mobile-only" style="margin-top: auto; padding-top: 1.5rem; width: 100%;">
+                <h4
+                    style="font-size: 0.8rem; color:var(--text-light); margin-bottom: 0.6rem; text-transform: uppercase; letter-spacing: 1px;">
+                    Quick Contact</h4>
+                <p style="font-size: 0.9rem; color:var(--text-dark); margin-bottom: 0.6rem; font-weight: 500;"><i
+                        class="fas fa-phone-alt" style="color:var(--primary); width: 25px;"></i> 099942 67066</p>
+                <p style="font-size: 0.9rem; color:var(--text-dark); font-weight: 500;"><i class="fas fa-clock"
+                        style="color:var(--primary); width: 25px;"></i> Open until 10:30 PM</p>
+            </li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-container"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Salem's Premium Wholesaler</span>
+            <h1 class="brand-font">Premium Fabrics,<br>Wholesale Prices</h1>
+            <p>Elevate your boutique or retail store with our curated collection of high-quality textiles and garments.
+                Unmatched quality, unbeatable wholesale rates.</p>
+            <div class="hero-cta">
+                <a href="#collection" class="btn btn-primary">Shop Collection</a>
+                <a href="javascript:void(0)" onclick="openEnquiryModal('General Inquiry', '')"
+                    class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+
+        <!-- Interactive Global Reach -->
+        <div class="hero-global">
+            <div class="globe-container">
+                <div class="orbit">
+                    <div class="shipment-dot"></div>
+                </div>
+                <div class="orbit reverse">
+                    <div class="shipment-dot"></div>
+                </div>
+                <i class="fas fa-globe-americas globe-icon"></i>
+            </div>
+            <div class="reach-card">
+                <h3 class="brand-font">Global Import & Export</h3>
+                <p>Welcome to KS Tex! We offer the finest premium wholesale garments tailored for your success.</p>
+                <div class="reach-stats">
+                    <div class="stat-item"><i class="fas fa-plane-departure"></i> Exporting to 20+ Countries</div>
+                    <div class="stat-item"><i class="fas fa-ship"></i> Importing Finest Materials</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip reveal">
+        <div class="trust-badge">
+            <div class="trust-icon"><i class="fas fa-box-open"></i></div>
+            <div class="trust-text">
+                <h4>Bulk Orders</h4>
+                <p>Wholesale exclusively</p>
+            </div>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-icon"><i class="fas fa-crown"></i></div>
+            <div class="trust-text">
+                <h4>Women-Owned</h4>
+                <p>Empowering business</p>
+            </div>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-icon"><i class="fas fa-star"></i></div>
+            <div class="trust-text">
+                <h4>Salem's #1</h4>
+                <p>5.0 Stars on Google</p>
+            </div>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-icon"><i class="fas fa-award"></i></div>
+            <div class="trust-text">
+                <h4>10+ Years</h4>
+                <p>Trusted quality</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section id="collection" class="section">
+        <div class="section-header reveal">
+            <h2 class="brand-font">Curated Collection</h2>
+            <p>Explore our premium textiles and wholesale garments</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card reveal">
+                <div class="product-tag">Premium Silk</div>
+                <div class="product-image"><img src="assets/silk_fabric_1775543939055.png" alt="Silk"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Bridal Silk</h3>
+                    <p>Luxurious traditional silk.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Bridal Silk', 'https://images.unsplash.com/photo-1606603050383-42d5c4e72031?w=500&auto=format&fit=crop&q=60')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.1s">
+                <div class="product-tag">Pure Cotton</div>
+                <div class="product-image"><img src="assets/cotton_print_1775543951934.png" alt="Cotton"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Designer Cotton</h3>
+                    <p>Breathable vibrant prints.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Designer Cotton', 'https://images.unsplash.com/photo-1596489370829-4158bcefa404?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.2s">
+                <div class="product-tag">Embroidery</div>
+                <div class="product-image"><img src="assets/embroidery_fabric_1775543970796.png" alt="Embroidery"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Handcrafted</h3>
+                    <p>Intricate detailing.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Handcrafted Embroidery', 'https://images.unsplash.com/photo-1584347575306-056fb6d01d4a?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.3s">
+                <div class="product-tag">Ethnic Wear</div>
+                <div class="product-image"><img src="assets/saree_set_1775543987944.png" alt="Sarees"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Saree Sets</h3>
+                    <p>Authentic textures.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Silk Saree Sets', 'https://images.unsplash.com/photo-1610030469983-98e550d6190c?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-tag">Linen</div>
+                <div class="product-image"><img src="assets/linen_rolls_1775544006232.png" alt="Linen"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Linen Rolls</h3>
+                    <p>High-grade linen.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Linen Rolls', 'https://images.unsplash.com/photo-1528318269466-6919bc89269e?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.1s">
+                <div class="product-tag">Georgette</div>
+                <div class="product-image"><img src="assets/floral_georgette_1775544026834.png" alt="Georgette"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Floral Georgette</h3>
+                    <p>Lightweight and flowing.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Floral Georgette', 'https://images.unsplash.com/photo-1610260799797-22f3e5362bf7?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.2s">
+                <div class="product-tag">Kurtis</div>
+                <div class="product-image"><img src="assets/readymade_kurtis_1775544044784.png" alt="Kurtis"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Readymade Kurtis</h3>
+                    <p>Trendy bulk kurtis.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Readymade Kurtis', 'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+            <div class="product-card reveal" style="transition-delay:0.3s">
+                <div class="product-tag">Dyeable</div>
+                <div class="product-image"><img src="assets/dyeable_fabric_1775544060453.png" alt="Dyeable"></div>
+                <div class="product-info">
+                    <h3 class="brand-font">Raw Materials</h3>
+                    <p>Customizable bases.</p><button class="btn-enquire"
+                        onclick="openEnquiryModal('Dyeable Raw Materials', 'https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=500&auto=format&fit=crop')">Enquire
+                        Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section reveal">
+        <div class="about-content">
+            <h2 class="brand-font">A Legacy of Quality in Salem</h2>
+            <p>Located in the heart of Tamil Nadu, KS Tex is a proud women-owned clothing wholesaler dedicated to
+                providing retailers and boutiques with the finest fabrics.</p>
+            <p>Our commitment to excellence allows us to supply South India's fashion market with products that combine
+                traditional craftsmanship and modern aesthetics.</p>
+        </div>
+        <div class="about-card">
+            <div class="contact-detail"><i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h4 class="brand-font">Store Location</h4>
+                    <p>Dinakaran Paper Company,<br>Old Bus Stand Rd, Salem</p>
+                </div>
+            </div>
+            <div class="contact-detail"><i class="fas fa-phone-alt"></i>
+                <div>
+                    <h4 class="brand-font">Call Us</h4>
+                    <p>099942 67066</p>
+                </div>
+            </div>
+            <div class="contact-detail"><i class="fas fa-clock"></i>
+                <div>
+                    <h4 class="brand-font">Operating Hours</h4>
+                    <p>Open daily until 10:30 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-choose">
+        <div class="section-header reveal">
+            <h2 class="brand-font">Why Partner With Us</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal">
+                <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                <h3 class="brand-font">Quality Fabrics</h3>
+                <p>Strict quality control assures premium texture and durability.</p>
+            </div>
+            <div class="feature-card reveal" style="transition-delay:0.1s">
+                <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                <h3 class="brand-font">Best Wholesale Rates</h3>
+                <p>Direct sourcing enables the most competitive B2B pricing.</p>
+            </div>
+            <div class="feature-card reveal" style="transition-delay:0.2s">
+                <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                <h3 class="brand-font">Fast Delivery</h3>
+                <p>Robust supply chain ensures smooth dispatch across India.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Retail Shop with Owner Branding -->
+    <section class="section branding-section" id="retail-branding">
+        <div class="branding-grid reveal">
+            <!-- Left Side: Interactive Text & Reviews -->
+            <div class="branding-content">
+                <span class="section-badge">Our Impact</span>
+                <h2 class="section-title brand-font" style="margin-bottom: 0;">Retail Shop with <span
+                        style="color:var(--primary); display:block;">Owner Branding</span></h2>
+                <div class="branding-slider-wrapper">
+                    <!-- Slider Container -->
+                    <div class="branding-slider">
+                        <!-- Slide 1 -->
+                        <div class="branding-slide active" data-video="d1.mp4">
+                            <p class="branding-desc">Transform your retail space with our premium branded garments.
+                                Build trust and instantly scale your business using KS Tex quality.</p>
+                            <div class="branding-review">
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p>"Adding KS Tex products doubled our store footfall. The branding speaks for itself."
+                                </p>
+                                <h4>- Anjali Boutiques</h4>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="branding-slide" data-video="d2.mp4">
+                            <p class="branding-desc">Stock the latest trends faster than your competitors. We supply
+                                what your customers are already looking for on social media.</p>
+                            <div class="branding-review">
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p>"We never run out of top-selling designs anymore. KS Tex delivery is absolutely
+                                    flawless."</p>
+                                <h4>- Modern Wear</h4>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="branding-slide" data-video="d3.mp4">
+                            <p class="branding-desc">Unbeatable wholesale margins ensure your retail business thrives in
+                                any market condition without sacrificing quality.</p>
+                            <div class="branding-review">
+                                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p>"Our profit margins skyrocketed after partnering up. Highly recommended wholesaler."
+                                </p>
+                                <h4>- Sri Kumaran Textiles</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controls -->
+                <div class="branding-controls">
+                    <button class="brand-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="brand-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                    <div class="slide-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Insta-Reel Video Player -->
+            <div class="branding-video-container">
+                <div class="reel-player">
+                    <video id="reel-video" src="assets/d1.mp4" autoplay loop muted playsinline autobuffer></video>
+                    <!-- Reel UI Overlay -->
+                    <div class="reel-overlay">
+                        <div class="reel-header" style="justify-content: space-between; width: 100%;">
+                            <div style="display:flex; align-items:center; gap:0.5rem;"><i class="fab fa-instagram"></i>
+                                Reels</div>
+                            <div id="reel-volume-btn"
+                                style="cursor:pointer; font-size: 1.2rem; background: rgba(0,0,0,0.5); width: 35px; height: 35px; display: flex; align-items: center; justify-content: center; border-radius: 50%; pointer-events: all; backdrop-filter: blur(5px);">
+                                <i class="fas fa-volume-mute"></i>
+                            </div>
+                        </div>
+                        <div class="reel-actions">
+                            <div class="reel-icon"><i class="far fa-heart"></i><span>1.2k</span></div>
+                            <div class="reel-icon"><i class="far fa-comment"></i><span>45</span></div>
+                            <div class="reel-icon"><i class="far fa-paper-plane"></i></div>
+                            <div class="reel-icon"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="reel-footer">
+                            <div class="reel-user">
+                                <div class="reel-avatar">KS</div>
+                                <span class="brand-font" style="font-size:1.1rem; letter-spacing:1px;">ks_tex_786</span>
+                                <button class="btn-follow">Follow</button>
+                            </div>
+                            <p>Quality that defines your retail success ✨ #Wholesale #KSTex</p>
+                            <div class="reel-music"><i class="fas fa-music"></i> KS Tex Original Audio</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+        <div class="section-header reveal">
+            <h2 class="brand-font">Client Reviews</h2>
+            <p>Proudly rated 5.0 stars on Google</p>
+        </div>
+        <div class="testimonial-carousel reveal">
+            <div class="testimonial-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-text">"Quality of silk is unmatched. Found a reliable wholesaler in Salem."</p>
+                <h4 class="brand-font">- Priya Textiles</h4>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-text">"Amazing wholesale prices. They understand EXACT trends."</p>
+                <h4 class="brand-font">- Lakshmi Boutique</h4>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-text">"Buying in bulk for 2 years. Very trustworthy delivery."</p>
+                <h4 class="brand-font">- S. Kumar Garments</h4>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                        class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-text">"Best wholesale shop in Salem. Top-notch ethnic wear."</p>
+                <h4 class="brand-font">- Meena Fashions</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="section">
+        <div class="contact-grid reveal">
+            <div class="contact-info-wrap">
+                <h2 class="brand-font">Get in Touch</h2>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Old Bus Stand Rd, Daddubaikuttai, Salem, TN 636001</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>099942 67066</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="far fa-clock"></i></div>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Open daily until 10:30 PM</p>
+                    </div>
+                </div>
+                <a href="javascript:void(0)" onclick="openEnquiryModal('General Inquiry', '')" class="btn btn-primary"
+                    style="width: fit-content; padding: 0.7rem 1.8rem; display: inline-flex;"><i
+                        class="fab fa-whatsapp"></i> Message on WhatsApp</a>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15630.707573030248!2d78.14088925!3d11.6666299!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babf04f2f11edc9%3A0x6d11b3af21ab66e7!2sOld%20Bus%20Stand%20Rd%2C%20Salem%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h2 class="footer-logo brand-font">KS <span>Tex</span></h2>
+                <p>Welcome to KS Tex, Salem's leading women-owned wholesaler for premium fabrics and garments. We specialize in supplying high-quality wholesale textiles, ethnic wear, and designer materials to retailers across South India and beyond.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/ks_tex_786?igsh=MTAyNHR4dHR6MjVicg==" target="_blank" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="javascript:void(0)" onclick="openEnquiryModal('General Inquiry', '')" aria-label="Message us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3 class="brand-font">Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collection">Wholesale Collection</a></li>
+                    <li><a href="#about">Our Legacy</a></li>
+                    <li><a href="#retail-branding">Retail Branding</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3 class="brand-font">Categories</h3>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="openEnquiryModal('Bridal Silk', '')">Bridal Silk</a></li>
+                    <li><a href="javascript:void(0)" onclick="openEnquiryModal('Designer Cotton', '')">Designer Cotton</a></li>
+                    <li><a href="javascript:void(0)" onclick="openEnquiryModal('Silk Saree Sets', '')">Saree Collections</a></li>
+                    <li><a href="javascript:void(0)" onclick="openEnquiryModal('Linen Rolls', '')">Bulk Linen</a></li>
+                    <li><a href="javascript:void(0)" onclick="openEnquiryModal('Floral Georgette', '')">Trend Wear</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3 class="brand-font">Contact Details</h3>
+                <div style="font-size: 0.95rem; color:#999; line-height: 1.8;">
+                    <p style="margin-bottom: 0.8rem;"><i class="fas fa-map-marker-alt" style="color:var(--secondary); width: 25px;"></i> Dinakaran Paper Company,<br>Old Bus Stand Rd, Salem, TN 636001</p>
+                    <p style="margin-bottom: 0.8rem;"><i class="fas fa-phone-alt" style="color:var(--secondary); width: 25px;"></i> 099942 67066</p>
+                    <p><i class="far fa-clock" style="color:var(--secondary); width: 25px;"></i> Mon - Sun: 9:00 AM - 10:30 PM</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 KS Tex Textiles & Garments. All Rights Reserved.</p>
+            <p>Premium Wholesale Partner in Tamil Nadu</p>
+        </div>
+    </footer>
+
+    <!-- Floating WA -->
+    <a href="javascript:void(0)" onclick="openEnquiryModal('General Inquiry', '')" class="float-wa"><i
+            class="fab fa-whatsapp"></i></a>
+
+    <!-- Enquiry Modal -->
+    <div class="modal-overlay" id="enquiryModal">
+        <div class="modal-box">
+            <span class="modal-close" onclick="closeEnquiryModal()"><i class="fas fa-times"></i></span>
+
+            <div id="modalFormState">
+                <div class="modal-header">
+                    <h3 id="modalTitle" class="brand-font">Product Enquiry</h3>
+                    <p id="modalSubtitle">Interested in <strong id="modalProductName"
+                            style="color:var(--primary);"></strong>?<br>Fill out your details to connect.</p>
+                </div>
+                <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)">
+                    <div class="form-group" id="nameGroup">
+                        <label>Full Name *</label>
+                        <input type="text" id="eqName" class="form-control" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group" id="mobileGroup">
+                        <label>Mobile Number (WhatsApp) *</label>
+                        <input type="tel" id="eqMobile" class="form-control" required placeholder="+91 00000 00000">
+                    </div>
+                    <div class="form-group" id="descGroup">
+                        <label>Additional Requirements</label>
+                        <textarea id="eqDesc" class="form-control"
+                            placeholder="Quantity, sizing, colors, etc."></textarea>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-primary btn-full">Generate Order Details</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="modalProcessingState" class="processing-state">
+                <div class="spinner"></div>
+                <p><strong>Configuring your request...</strong><br><span
+                        style="font-size:0.9rem; color:var(--text-light);">Preparing details for WhatsApp</span></p>
+            </div>
+
+            <div id="modalSuccessState" class="success-state">
+                <i class="fab fa-whatsapp success-icon"></i>
+                <h3 class="brand-font" style="margin-bottom: 0.5rem; font-size:1.5rem;">Ready to Connect!</h3>
+                <p style="font-size: 0.95rem; margin-bottom: 1.5rem; color: var(--text-light);">Your information is
+                    securely formatted. Tap below to send it seamlessly via WhatsApp.</p>
+                <a href="#" id="finalWaBtn" class="btn btn-whatsapp-nav btn-full"
+                    style="justify-content: center; font-size: 1.1rem; padding: 1rem;"><i class="fab fa-whatsapp"
+                        style="font-size: 1.4rem;"></i> Proceed to WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // High-End Preloader Sequence
+            setTimeout(() => {
+                const p = document.getElementById('preloader');
+                p.style.opacity = '0';
+                p.style.pointerEvents = 'none';
+                setTimeout(() => p.style.display = 'none', 800);
+            }, 3200);
+
+            // Navbar
+            const nav = document.getElementById('navbar');
+            window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 50));
+
+            // Mobile Menu
+            const toggle = document.querySelector('.menu-toggle');
+            const links = document.querySelector('.nav-links');
+            const toggleIcon = toggle.querySelector('i');
+
+            toggle.addEventListener('click', () => {
+                links.classList.toggle('active');
+                if (links.classList.contains('active')) {
+                    toggleIcon.className = 'fas fa-times';
+                    toggle.style.color = 'var(--primary)';
+                } else {
+                    toggleIcon.className = 'fas fa-bars';
+                    toggle.style.color = '';
+                }
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+                links.classList.remove('active');
+                toggleIcon.className = 'fas fa-bars';
+                toggle.style.color = '';
+            }));
+
+            // Scroll Reveal
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('active'); observer.unobserve(e.target); } });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+            // Ripple
+            document.querySelectorAll('.btn').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    let rect = e.target.getBoundingClientRect();
+                    let ripple = document.createElement('span');
+                    ripple.className = 'ripple';
+                    ripple.style.left = `${e.clientX - rect.left}px`;
+                    ripple.style.top = `${e.clientY - rect.top}px`;
+                    this.appendChild(ripple);
+                    setTimeout(() => ripple.remove(), 600);
+                });
+            });
+
+            // Reel Branding Layout & Synchronization
+            const rSlides = document.querySelectorAll('.branding-slide');
+            const rDots = document.querySelectorAll('.slide-dots .dot');
+            const rPrevBtn = document.querySelector('.prev-btn');
+            const rNextBtn = document.querySelector('.next-btn');
+            const reelVideo = document.getElementById('reel-video');
+            let currentReelIndex = 0;
+            let reelInterval;
+
+            function goToReel(index) {
+                if (!rSlides.length) return;
+                rSlides[currentReelIndex].classList.remove('active');
+                rDots[currentReelIndex].classList.remove('active');
+                currentReelIndex = index;
+                if (currentReelIndex >= rSlides.length) currentReelIndex = 0;
+                if (currentReelIndex < 0) currentReelIndex = rSlides.length - 1;
+                rSlides[currentReelIndex].classList.add('active');
+                rDots[currentReelIndex].classList.add('active');
+
+                // Change video synced to slide
+                const newVideoSrc = rSlides[currentReelIndex].getAttribute('data-video');
+                if (newVideoSrc && reelVideo) {
+                    const wasMuted = reelVideo.muted;
+                    reelVideo.src = `assets/${newVideoSrc}`;
+                    reelVideo.muted = wasMuted; // preserve muted state across videos
+                    const playPromise = reelVideo.play();
+                    if (playPromise !== undefined) {
+                        playPromise.catch(() => {
+                            reelVideo.muted = true;
+                            reelVideo.play();
+                            const volIcon = document.querySelector('#reel-volume-btn i');
+                            if (volIcon) volIcon.className = 'fas fa-volume-mute';
+                        });
+                    }
+                }
+            }
+
+            if (rNextBtn) rNextBtn.addEventListener('click', () => { goToReel(currentReelIndex + 1); resetReelInterval(); });
+            if (rPrevBtn) rPrevBtn.addEventListener('click', () => { goToReel(currentReelIndex - 1); resetReelInterval(); });
+            rDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => { goToReel(index); resetReelInterval(); });
+            });
+
+            function startReelInterval() { reelInterval = setInterval(() => goToReel(currentReelIndex + 1), 30000); }
+            function resetReelInterval() { clearInterval(reelInterval); startReelInterval(); }
+
+            // start the automated reel sync sequence
+            startReelInterval();
+
+            // Reel Volume Control & Autoplay Observer
+            const reelVolumeBtn = document.getElementById('reel-volume-btn');
+            const volIcon = reelVolumeBtn ? reelVolumeBtn.querySelector('i') : null;
+
+            if (reelVolumeBtn) {
+                reelVolumeBtn.addEventListener('click', (e) => {
+                    e.stopPropagation(); // prevent clicking behind
+                    reelVideo.muted = !reelVideo.muted;
+                    if (volIcon) {
+                        volIcon.className = reelVideo.muted ? 'fas fa-volume-mute' : 'fas fa-volume-up';
+                    }
+                });
+            }
+
+            const reelSection = document.getElementById('retail-branding');
+            if (reelSection && reelVideo) {
+                const reelObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            reelVideo.muted = false;
+                            const playPromise = reelVideo.play();
+                            if (playPromise !== undefined) {
+                                playPromise.catch(() => {
+                                    // if browser blocks unmuted autoplay, smoothly fallback to muted
+                                    reelVideo.muted = true;
+                                    reelVideo.play();
+                                }).then(() => {
+                                    // update UI accurately
+                                    if (volIcon) volIcon.className = reelVideo.muted ? 'fas fa-volume-mute' : 'fas fa-volume-up';
+                                });
+                            }
+                        } else {
+                            reelVideo.muted = true; // safely mute when leaving view
+                            if (volIcon) volIcon.className = 'fas fa-volume-mute';
+                        }
+                    });
+                }, { threshold: 0.5 });
+                reelObserver.observe(reelSection);
+            }
+
+            // Particles
+            const container = document.getElementById('particles-container');
+            for (let i = 0; i < 30; i++) {
+                let p = document.createElement('div');
+                p.className = 'particle';
+                p.style.width = p.style.height = `${Math.random() * 6 + 2}px`;
+                p.style.left = `${Math.random() * 100}%`;
+                p.style.animationDuration = `${Math.random() * 15 + 10}s`;
+                p.style.animationDelay = `${Math.random() * 10}s`;
+                container.appendChild(p);
+            }
+
+            // Enquiry Modal Logic
+            window.currentEnquiryProduct = '';
+
+            window.openEnquiryModal = (productName) => {
+                window.currentEnquiryProduct = productName;
+
+                const title = document.getElementById('modalTitle');
+                const subtitle = document.getElementById('modalSubtitle');
+                const mobileGroup = document.getElementById('mobileGroup');
+                const descGroup = document.getElementById('descGroup');
+                const btnState = document.querySelector('#enquiryForm button[type="submit"]');
+
+                if (productName === 'General Inquiry') {
+                    title.innerText = 'Chat with us';
+                    subtitle.innerHTML = 'Enter your name below to connect with us on WhatsApp!';
+                    mobileGroup.style.display = 'none';
+                    descGroup.style.display = 'none';
+                    document.getElementById('eqMobile').removeAttribute('required');
+                    btnState.innerText = 'Start Chat';
+                } else {
+                    title.innerText = 'Product Enquiry';
+                    subtitle.innerHTML = `Interested in <strong style="color:var(--primary);">${productName}</strong>?<br>Fill out your details to connect.`;
+                    mobileGroup.style.display = 'block';
+                    descGroup.style.display = 'block';
+                    document.getElementById('eqMobile').setAttribute('required', 'true');
+                    btnState.innerText = 'Generate Order Details';
+                }
+
+                // Reset states
+                document.getElementById('modalFormState').style.display = 'block';
+                document.getElementById('modalProcessingState').style.display = 'none';
+                document.getElementById('modalSuccessState').style.display = 'none';
+                document.getElementById('enquiryForm').reset();
+
+                document.getElementById('enquiryModal').classList.add('active');
+                document.body.style.overflow = 'hidden'; // prevent scrolling
+            };
+
+            window.closeEnquiryModal = () => {
+                document.getElementById('enquiryModal').classList.remove('active');
+                document.body.style.overflow = 'auto'; // restore scrolling
+            };
+
+            // Close on outside click shadow
+            document.getElementById('enquiryModal').addEventListener('click', (e) => {
+                if (e.target.id === 'enquiryModal') closeEnquiryModal();
+            });
+
+            // Form simulation & WhatsApp encoding
+            window.handleEnquirySubmit = (e) => {
+                e.preventDefault();
+                const name = document.getElementById('eqName').value;
+                let text = '';
+
+                if (window.currentEnquiryProduct === 'General Inquiry') {
+                    text = `Hello KS Tex! 👋\n\nMy name is *${name}*.\nI would like to know more about your collections.`;
+                } else {
+                    const mobile = document.getElementById('eqMobile').value;
+                    const desc = document.getElementById('eqDesc').value || 'No specific requirements given.';
+                    text = `Hello KS Tex! 👋\n\nI am interested in ordering: *${window.currentEnquiryProduct}*\n\n👤 *Client Details:*\nName: ${name}\nMobile: ${mobile}\n\n📝 *Custom Requirements:*\n_${desc}_`;
+                }
+
+                const finalUrl = `https://wa.me/919994267066?text=${encodeURIComponent(text)}`;
+                document.getElementById('finalWaBtn').href = finalUrl;
+
+                // Processing animation
+                document.getElementById('modalFormState').style.display = 'none';
+                document.getElementById('modalProcessingState').style.display = 'flex';
+
+                setTimeout(() => {
+                    document.getElementById('modalProcessingState').style.display = 'none';
+                    document.getElementById('modalSuccessState').style.display = 'flex';
+                }, 2000);
+            };
+        });
+    </script>
+</body>
+
+</html>
